@@ -1,8 +1,4 @@
-
-[**Text**](sdfa)
-
-
-[[my internal link|internal-ref]] 
+[[**my internal link**|internal-ref]]          [[**my internal link**|internal-ref]]   
 
 
 ### About ScreenTiger Software
