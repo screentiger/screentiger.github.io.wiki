@@ -1,0 +1,1 @@
+This Wiki is about ScreenTiger Concept&Terms
