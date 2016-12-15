@@ -1,10 +1,7 @@
 * [[Home]]
-* [[ScreenTiger Concept ]]
-
+* [[ScreenTiger Concept&Terms ]]
 * [[User Guide ]]
-** [[Windows Version User Guide ]]
-** [[Mac Version User Guide]]
-
+** [[Windows Version]]
+** [[Mac Version]]
 * [[Tips]]
-** [[leve2]]
-** [[leve3]]
+
