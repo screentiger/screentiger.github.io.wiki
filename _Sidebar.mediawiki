@@ -1,5 +1,7 @@
 * [[Home]]
 * [[ScreenTiger Concept&Terms ]]
+* [[5 minutes guide]]
+* [[Free license for open source community]]
 * [[User Guide ]]
 ** [[Windows Version]]
 ** [[Mac Version]]
